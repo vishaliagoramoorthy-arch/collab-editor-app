@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #f7f7f5; --ink: #1c1c1a; }
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.ProseMirror {
+  min-height: 60vh;
+  outline: none;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+.ProseMirror p { margin: 0 0 0.75rem; }
+.ProseMirror h1 { font-size: 1.8rem; font-weight: 700; margin: 1.2rem 0 0.6rem; }
+.ProseMirror h2 { font-size: 1.4rem; font-weight: 700; margin: 1rem 0 0.5rem; }
+.ProseMirror ul, .ProseMirror ol { padding-left: 1.4rem; margin: 0 0 0.75rem; }
+.ProseMirror code { background: #ececea; padding: 0.1rem 0.3rem; border-radius: 4px; font-size: 0.9em; }
+
+.collaboration-cursor__caret {
+  border-left: 1px solid #0d0d0d;
+  border-right: 1px solid #0d0d0d;
+  margin-left: -1px; margin-right: -1px;
+  pointer-events: none; position: relative; word-break: normal;
+}
+.collaboration-cursor__label {
+  border-radius: 3px 3px 3px 0;
+  color: #fff; font-size: 12px; font-weight: 600;
+  left: -1px; line-height: normal; padding: 0.1rem 0.3rem;
+  position: absolute; top: -1.4em; user-select: none; white-space: nowrap;
+}

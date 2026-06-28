@@ -1,0 +1,19 @@
+{
+  "name": "collab-editor-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Custom WebSocket backend for the collaborative document editor",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "lib0": "^0.2.94",
+    "ws": "^8.18.0",
+    "y-protocols": "^1.0.6",
+    "yjs": "^13.6.18"
+  }
+}
